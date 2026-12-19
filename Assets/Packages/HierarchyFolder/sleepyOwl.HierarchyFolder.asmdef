@@ -1,0 +1,14 @@
+{
+    "name": "sleepyOwl.HierarchyFolder",
+    "rootNamespace": "SleepyOwl.HierarchyFolder",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

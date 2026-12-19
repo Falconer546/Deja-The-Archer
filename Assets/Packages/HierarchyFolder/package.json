@@ -1,0 +1,11 @@
+{
+  "name": "com.SleepyOwl.HierarchyFolder",
+  "version": "1.0.0",
+  "displayName": "HierarchyFolder",
+  "description": "A Unity package that provides a custom folder icon in the hierarchy window.",
+  "unity": "6.5",
+  "unityRelease": "4f1",
+  "author": {
+    "name": "SleepyOwl"
+  }
+}
